@@ -128,4 +128,64 @@ export const projectsData: Project[] = [
     ],
     accentColor: "#A0522D",
   },
+  {
+    id: "sky-panel",
+    title: "Sky-Panel",
+    subtitle: "High-Speed Pterodactyl Minecraft Server Control Workspace",
+    badge: "Full-Stack • Security-Hardened",
+    description:
+      "Sky-Panel is a fast, security-hardened Next.js control plane for Pterodactyl Minecraft servers. It connects to any HTTPS Pterodactyl panel via Client API keys and gives owners, operators, and viewers role-based access to live console streaming, telemetry charts, file management, plugin installers, automated backups, MySQL databases, and world settings.",
+    problemSolved:
+      "Replaces sluggish default panel workflows with an instant workspace featuring encrypted server-side credential storage, strict MFA/RLS enforcement, SSRF-protected outbound transfers, and 1-hop Wings WebSocket streaming.",
+    featured: true,
+    tags: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase Auth & RLS",
+      "Pterodactyl Client API",
+      "Recharts",
+      "Vitest",
+    ],
+    metrics: "Live WSS Console • RBAC + MFA • AES-256-GCM",
+    languages: ["TypeScript", "SQL (PostgreSQL RLS)"],
+    liveUrl: "https://sky-panel-ptreodactyl.vercel.app/",
+    githubUrl: "https://github.com/ns736764-wq/ptero-fly",
+    quickLinks: [
+      {
+        label: "Live Web App",
+        url: "https://sky-panel-ptreodactyl.vercel.app/",
+        description: "Production Sky-Panel workspace on Vercel",
+      },
+      {
+        label: "Interactive Preview",
+        url: "https://sky-panel-ptreodactyl.vercel.app/preview",
+        description: "Explore the panel UI with sample server data",
+      },
+      {
+        label: "GitHub Repository",
+        url: "https://github.com/ns736764-wq/ptero-fly",
+        description: "Full source code, security policies & tests",
+      },
+    ],
+    highlights: [
+      {
+        title: "Real-Time Console, Telemetry & File Manager",
+        detail:
+          "Streams live Wings WebSocket console logs (with SSE polling fallback), CPU/RAM/network telemetry charts, full file editor with chmod & URL pull, and Modrinth/Hangar/CurseForge plugin installs.",
+      },
+      {
+        title: "Minecraft Tools: World Settings, MOTD & Server Icon",
+        detail:
+          "Edit server.properties world & gameplay settings, design color-coded MOTDs, and auto-resize uploaded or remote images into 64x64 server-icon.png files.",
+      },
+      {
+        title: "Defense-in-Depth Security & Role-Based Access",
+        detail:
+          "Encrypts provider keys with AES-256-GCM, enforces AAL2 MFA across server actions and Postgres RLS, separates destructive backup permissions, and logs mutations to a structured audit trail.",
+      },
+    ],
+    accentColor: "#f97316",
+  },
 ];
